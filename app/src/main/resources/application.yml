@@ -14,7 +14,7 @@ spring:
 
 algolia:
   base-url: https://hn.algolia.com/api/v1
-  fetch-schedule: 0 * * * * * # second | minute | hour | day of month | month | year
+  fetch-schedule: 0 0 * * * * # second | minute | hour | day of month | month | year
 
 security:
   jwt:

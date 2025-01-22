@@ -1,0 +1,35 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/articles
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+algolia:
+  base-url: https://hn.algolia.com/api/v1
+  fetch-schedule: 0 * * * * * # second | minute | hour | day of month | month | year
+
+security:
+  jwt:
+    secret: YWFhYjJmNWEtZjg4Ni00ZTZjLTlkZTItZGFkNWQwODViYjc4
+    expiration: 86400000 # Expiration time in milliseconds
+
+springdoc:
+  info:
+    title: Java News Aggregator API
+    description: API with the latest Java-related stories and comments posted on Hacker News
+    version: 1.0.0
+  api-docs:
+    path: /api/docs
+  swagger-ui:
+    path: /api/docs/swagger-ui.html
+    doc-expansion: none
+    operationSorter: method
+    disable-swagger-default-url: true
